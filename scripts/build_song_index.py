@@ -2,7 +2,7 @@ import os
 from song import Song
 from compile import sort_songs
 
-files = filter(lambda x: len(x) >= 6 and x[-6:] == ".fasta", os.listdir(os.getcwd()+"/songs"))
+files = sorted(filter(lambda x: len(x) >= 6 and x[-6:] == ".fasta", os.listdir(os.getcwd()+"/songs")))
 result = ''
 result += '{'
 result += '"paths":'
